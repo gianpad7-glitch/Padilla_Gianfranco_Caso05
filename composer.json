@@ -1,0 +1,7 @@
+{
+    "name": "padilla/cafeteria",
+    "description": "Pedidos de mostrador - Caso 05",
+    "type": "project",
+    "require": {"php": ">=8.1", "ext-pdo_mysql": "*"},
+    "autoload": {"psr-4": {"Cafe\\": "src/"}}
+}
