@@ -35,4 +35,4 @@ Realicé las pruebas en mi laptop con Laragon desde `D:\laragon\www\Padilla_Gian
 - Validación: public/index.php verifica el rol Cocina y Cafeteria::preparar actualiza solo un pedido pendiente.
 
 ## Uso de IA
-Se utilizó ChatGPT para desarrollar y probar la aplicación. Una sugerencia fue validar el rango desde el servidor. El ajuste consistió en permitir escribir 11 en el formulario para que PHP pudiera recibir el intento y mostrar el rechazo junto al resumen. La prueba en el navegador confirmó que el pedido original se conservó.
+Usé IA como apoyo para desarrollar y comprender la aplicación y redactar la documentación. 
