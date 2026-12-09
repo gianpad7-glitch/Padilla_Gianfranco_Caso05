@@ -23,7 +23,7 @@ La base caso05_cafeteria_gianfranco empieza con cero pedidos. El servidor web us
 Abrir http://127.0.0.1:8055 y dejar abierta la terminal. La clave ficticia de diego y cocina es Cafe05! (incluye el signo final).
 
 ## Demostración
-Con diego buscar CAF-01 y registrar 3 unidades. El resumen se abre en Mis pedidos. Intentar 11 unidades antes de preparar el pedido. Con cocina en incógnito marcar el pedido como preparado. Actualizar la vista de Diego. Completa evidencias.md y guarda tus capturas en evidencias/.
+Con diego buscar CAF-01 y registrar 3 unidades. El resumen se abre en Mis pedidos. Intentar 11 unidades antes de preparar el pedido. Con cocina en incógnito marcar el pedido como preparado. Actualizar la vista de Diego. Consulta las pruebas de Gianfranco en evidencias.md y las capturas en evidencias/.
 
 ## Implementación
 El controlador public/index.php valida sesión, rol y token. Caja consulta sus propios pedidos. Cocina trabaja con los pendientes. En src/Cafeteria.php se valida la cantidad, se comprueba el estado activo y se toma el precio de MySQL. Se guarda el código, el precio unitario y el total del momento de la compra. El cambio de estado exige que el pedido siga pendiente.
