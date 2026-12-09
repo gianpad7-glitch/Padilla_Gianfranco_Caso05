@@ -36,3 +36,4 @@ Realicé las pruebas en mi laptop con Laragon desde `D:\laragon\www\Padilla_Gian
 
 ## Uso de IA
 Usé IA como apoyo para desarrollar y comprender la aplicación y redactar la documentación. 
+Una sugerencia de la IA fue validar en PHP que la cantidad estuviera entre 1 y 10. El formulario se dejó abierto a valores fuera de ese rango para comprobar el rechazo del servidor. Yo mismo ingresé 11 unidades y confirmé que el sistema rechazó el intento y conservó el pedido original de 3 unidades por S/ 19.50.
